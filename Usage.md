@@ -2,7 +2,6 @@
 
 Основная функция:
 
-```python
 from validator_tool import classify_input
 
 result = classify_input("user@example.com")  # → "email"
