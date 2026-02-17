@@ -8,5 +8,10 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ваш-логин/string-classifier.git
-   cd string-classifier
+   git clone https://github.com/Mar25119/validatorsLib
+
+2. Установите зависимости
+   pip install validators
+
+3.Запустите:
+   python validator_tool.py
