@@ -9,6 +9,6 @@
 Проект создан в учебных целях для изучения практик валидации данных в Python.
 
 ## 🔗 Быстрые ссылки
-- [Установка](https://journal.top-academy.ru/ru/main/homework/page/index)
+- [Установка](Instalation)
 - [Использование](Usage)
 - [Примеры](Examples)
