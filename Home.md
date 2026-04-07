@@ -9,6 +9,6 @@
 Проект создан в учебных целях для изучения практик валидации данных в Python.
 
 ## 🔗 Быстрые ссылки
-- [Установка](https://www.jetphotos.com/registration/D-ASBG)
+- [Установка](https://journal.top-academy.ru/ru/main/homework/page/index)
 - [Использование](Usage)
 - [Примеры](Examples)
